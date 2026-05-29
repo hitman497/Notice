@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>爱老婆，爱冻哥 ❤️</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Microsoft YaHei", sans-serif;
+            background: linear-gradient(120deg, #ff9a9e 0%, #fecfef 50%, #fecfef 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            color: #fff;
+            text-shadow: 0 0 10px rgba(255,255,255,0.5);
+            overflow-x: hidden;
+        }
+
+        .title {
+            font-size: 50px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            animation: beat 1.5s infinite alternate;
+            color: #fff;
+        }
+
+        .subtitle {
+            font-size: 26px;
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+
+        .love-box {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 40px 60px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 0 30px rgba(255, 105, 180, 0.3);
+            text-align: center;
+        }
+
+        .text {
+            font-size: 32px;
+            line-height: 1.8;
+            margin: 15px 0;
+        }
+
+        .heart {
+            color: #ff5252;
+            font-size: 40px;
+            animation: heart 1s infinite alternate;
+        }
+
+        @keyframes beat {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.08); }
+        }
+
+        @keyframes heart {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.2); }
+        }
+
+        .footer {
+            margin-top: 50px;
+            font-size: 18px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="love-box">
+        <div class="title">❤️ 真爱宣言 ❤️</div>
+        <div class="subtitle">一生温柔，满心欢喜</div>
+
+        <div class="text">我 <span class="heart">❤️</span> 老婆</div>
+        <div class="text">我 <span class="heart">❤️</span> 冻哥</div>
+
+        <div class="text" style="margin-top:30px; font-size:24px;">
+            老婆是温柔，是偏爱，是唯一<br>
+            冻哥是深情，是守护，是真心
+        </div>
+    </div>
+
+    <div class="footer">
+        满心满眼都是你 ❤️ 永远爱你们
+    </div>
+
+</body>
+</html>
